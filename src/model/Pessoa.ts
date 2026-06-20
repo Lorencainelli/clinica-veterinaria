@@ -6,8 +6,7 @@ export class Pessoa {
 
   constructor(nome: string, cpf: string, telefone: string, email: string) {
     if (!nome || nome.trim().length === 0) throw new Error("Nome é obrigatório.");
-    
-    // Usando o método de validação logo na criação do objeto (Fail-Fast)
+
     if (!Pessoa.validarCPF(cpf)) throw new Error("CPF inválido. Deve conter 11 dígitos numéricos.");
     
     this._nome = nome;
@@ -23,7 +22,7 @@ export class Pessoa {
 
   public atualizarTelefone(novoTelefone: string): void {
     if (!novoTelefone) throw new Error("Telefone inválido.");
-    this._telefone = - novoTelefone;
+    this._telefone = novoTelefone;
   }
 
   public atualizarEmail(novoEmail: string): void {

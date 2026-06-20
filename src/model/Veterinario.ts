@@ -22,7 +22,7 @@ export class Veterinario extends Pessoa {
     if (!crmv || crmv.trim().length === 0) throw new Error("CRMV obrigatório.");
     
     this._crmv = crmv;
-    this._especialidade = specialty || "clinico";
+    this._especialidade = especialidade || "clinico";
   }
 
   public get crmv(): string { return this._crmv; }
